@@ -1,0 +1,48 @@
+.info {
+  margin: 0 0 8px;
+  color: var(--color-muted);
+}
+
+.ranked {
+  display: inline-block;
+  padding: 1px 8px;
+  border: 1px solid var(--color-warn);
+  border-radius: 999px;
+  color: var(--color-warn);
+  font-size: 0.85rem;
+}
+
+.change {
+  white-space: nowrap;
+}
+
+.up {
+  color: var(--color-ok);
+}
+
+.down {
+  color: var(--color-danger);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.note {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.clock {
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.urgent {
+  color: var(--color-danger);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}

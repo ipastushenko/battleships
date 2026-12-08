@@ -1,0 +1,50 @@
+:root {
+  --color-bg: #0b1e33;
+  --color-text: #e6eef7;
+  --color-muted: #9fb3c8;
+  --color-grid: #2d5580;
+  --color-water: #12365c;
+  --color-water-hover: #1c4f84;
+  --color-ok: #7ee2a8;
+  --color-warn: #f0b96a;
+  --color-danger: #f08a8a;
+
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+:root {
+  --color-accent: #6cc4ff;
+  --color-ship: #6b7f96;
+  --color-hit: #c4573e;
+  --color-sunk: #7a2a24;
+  --color-preview-ok: #3f9d6b;
+  --color-preview-bad: #a8444a;
+  --color-panel: #102a47;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+/* full-page status text (loading, server unreachable) */
+.center {
+  margin: 20vh auto 0;
+  text-align: center;
+}

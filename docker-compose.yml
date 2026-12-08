@@ -1,0 +1,42 @@
+# No depends_on on purpose: every service starts on its own and
+# retries its dependencies (the server reconnects to Postgres with backoff,
+# the web client's socket reconnects to the server).
+services:
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-battleship}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-battleship}
+      POSTGRES_DB: ${POSTGRES_DB:-battleship}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./docker/postgres/init:/docker-entrypoint-initdb.d:ro
+
+  server:
+    build:
+      context: ./server
+      dockerfile: Dockerfile.dev
+    env_file: ./server/.env
+    ports:
+      - "${SERVER_PORT:-3000}:3000"
+    volumes:
+      - ./server:/app
+      - /app/node_modules
+
+  client-web:
+    build:
+      context: ./client-web
+      dockerfile: Dockerfile.dev
+    env_file: ./client-web/.env
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+    ports:
+      - "${CLIENT_WEB_PORT:-5173}:5173"
+    volumes:
+      - ./client-web:/app
+      - /app/node_modules
+
+volumes:
+  pgdata:

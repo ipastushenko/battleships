@@ -1,0 +1,59 @@
+.banner {
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.you {
+  background: #1d5c3c;
+}
+
+.wait {
+  background: var(--color-panel);
+}
+
+.warn {
+  background: #6a4a1c;
+}
+
+.log {
+  min-width: 200px;
+}
+
+.logTitle {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.list {
+  max-height: 360px;
+  margin: 0;
+  padding-left: 32px;
+  overflow-y: auto;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.empty {
+  color: var(--color-muted);
+}
+
+.who {
+  color: var(--color-muted);
+}
+
+.hit {
+  color: #f0a58a;
+}
+
+.sunk {
+  color: #ff7b6b;
+  font-weight: 600;
+}
+
+.current {
+  background: var(--color-panel);
+  outline: 1px solid var(--color-accent);
+}

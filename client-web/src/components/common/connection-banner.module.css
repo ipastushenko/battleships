@@ -1,0 +1,17 @@
+.ok,
+.warn {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0;
+  padding: 6px 16px;
+  text-align: center;
+}
+
+.ok {
+  background: #1d5c3c;
+}
+
+.warn {
+  background: #6a4a1c;
+}
